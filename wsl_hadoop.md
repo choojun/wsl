@@ -484,7 +484,7 @@ Run the following commands from Ubuntu with user **hduser**
 
 3. Run a MapReduce job from an example
    ~~~bash
-   hduser@MyPC:~$ ~/hadoop3/bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-3.4.3.jar grep input output 'dfs[a-z.]+'
+   hduser@MyPC:~$ ~/hadoop3/bin/hadoop jar ~/hadoop3/share/hadoop/mapreduce/hadoop-mapreduce-examples-3.4.3.jar grep input output 'dfs[a-z.]+'
    ~~~
 
 4. View the output files on the distributed system
