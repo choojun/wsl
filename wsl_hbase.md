@@ -53,8 +53,8 @@ HBase has many features which supports both linear and modular scaling. HBase cl
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ ~/kafka/bin/kafka-server-stop.sh
    hduser@MyPC:~$ jps
-   hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
-   hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
+   hduser@MyPC:~$ ~/hadoop3/sbin/stop-yarn.sh
+   hduser@MyPC:~$ ~/hadoop3/sbin/stop-dfs.sh
    hduser@MyPC:~$ jps
    ~~~
    > Attention! Please wait at least 30 seconds after issuing the stop command. Responses might be slow, and do use the command jps to observe the termination of service, i.e. **Kafka**.
