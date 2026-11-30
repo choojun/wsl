@@ -230,7 +230,7 @@ Read more at URL https://kafka-python.readthedocs.io/en/master/
    ...	  time.sleep(10)
    ...	  print("i = ", i)
    ...	  producer.send('test', str(i*10) + " seconds have passed", partition=0)
-   ...     i += 1
+   ...    i += 1
    ~~~
 
 3. Use another terminal as **consumer** by login as **hduser**, activate the venv, and invoke Pyspark Shell
