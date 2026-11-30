@@ -128,14 +128,14 @@
    > > This is the second test message
    > 
    > To quit, press Ctrl-C. Note that messages are stored by default in the /tmp/kafka-logs/ directory or set as the value of log.dirs in the config/server.properties file.
+   >
+   > To delete a specific topic.
+   > ~~~bash
+   > hduser@MyPC:~$ ~/kafka/bin/kafka-topics.sh --delete --bootstrap-server localhost:9092 --topic test
+   > ~~~
 
-4. **Producer terminal**: To delete a specific topic.
-   ~~~
-   hduser@MyPC:~$ ~/kafka/bin/kafka-topics.sh --delete --bootstrap-server localhost:9092 --topic test
-   ~~~
-
-5. To simulate a **consumer terminal**, open another terminal of Ubuntu and login as **hduser**.
-6. **Consumer terminal**: To consume messages by start a console-based consumer with command as follow.
+4. To simulate a **consumer terminal**, open another terminal of Ubuntu and login as **hduser**.
+5. **Consumer terminal**: To consume messages by start a console-based consumer with command as follow.
    ~~~
    hduser@MyPC:~$ ~/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
    ~~~
