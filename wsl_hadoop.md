@@ -311,13 +311,7 @@ Run the following commands from Ubuntu with user **hduser**
    hduser@MyPC:~$ source ~/.bashrc
    ~~~
 
-4. Change directory to the Hadoop folder
-   ~~~bash
-   hduser@MyPC:~$ cd ~
-   hduser@MyPC:~$ cd hadoop3
-   ~~~
-
-5. Edit the ~/hadoop3/etc/hadoop/hadoop-env.sh file by adding the following environment variables at the end of file
+4. Edit the ~/hadoop3/etc/hadoop/hadoop-env.sh file by adding the following environment variables at the end of file
    ~~~bash
    # Add Java 17 compatibility opens flags for Hadoop
    export HADOOP_OPTS="$HADOOP_OPTS --add-opens=java.base/java.lang=ALL-UNNAMED"
@@ -332,13 +326,13 @@ Run the following commands from Ubuntu with user **hduser**
    ~~~
    > Remember to save the edited file by ctrl-x.
 
-6. Verify if the installation was successful
+5. Verify if the installation was successful
    ~~~bash
    hduser@MyPC:~/hadoop3$ hadoop
    ~~~
    > Running the above command should display various options.
 
-7. Edit the ~/hadoop3/etc/hadoop/core-site.xml file by adding the following configuration.
+6. Edit the ~/hadoop3/etc/hadoop/core-site.xml file by adding the following configuration.
    ~~~xml
    <configuration>
        <property>
@@ -349,7 +343,7 @@ Run the following commands from Ubuntu with user **hduser**
    ~~~
    > Remember to save the edited file by ctrl-x.
 
-8. Edit the ~/hadoop3/etc/hadoop/hdfs-site.xml file by adding the following configuration.
+7. Edit the ~/hadoop3/etc/hadoop/hdfs-site.xml file by adding the following configuration.
    ~~~xml
     <configuration>
        <property>
@@ -374,7 +368,7 @@ Run the following commands from Ubuntu with user **hduser**
    ~~~
    > Remember to save the edited file by ctrl-x.
 
-9. Edit the ~/hadoop3/etc/hadoop/mapred-site.xml file by adding the following configuration.
+8. Edit the ~/hadoop3/etc/hadoop/mapred-site.xml file by adding the following configuration.
    ~~~xml
     <configuration>
        <property>
@@ -397,7 +391,7 @@ Run the following commands from Ubuntu with user **hduser**
    ~~~
    > Remember to save the edited file by ctrl-x.
 
-10. Edit the ~/hadoop3/etc/hadoop/yarn-site.xml file by adding the following configuration.
+9. Edit the ~/hadoop3/etc/hadoop/yarn-site.xml file by adding the following configuration.
     ~~~xml
     <configuration>
       <property>
@@ -424,7 +418,7 @@ Run the following commands from Ubuntu with user **hduser**
     ~~~
     > Remember to save the edited file by ctrl-x.
 
-11. Edit the ~/hadoop3/etc/hadoop/yarn-env.sh file by adding the following configuration.
+10. Edit the ~/hadoop3/etc/hadoop/yarn-env.sh file by adding the following configuration.
     ~~~bash
     # Force YARN to pass modular opens flags to its JVM instances
     export YARN_OPTS="$YARN_OPTS --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED"
@@ -433,7 +427,7 @@ Run the following commands from Ubuntu with user **hduser**
 
 
 
-12. Format the namenode 
+11. Format the namenode 
     ~~~bash
     hduser@MyPC:~$ cd ~
     hduser@MyPC:~$ ls
@@ -442,7 +436,7 @@ Run the following commands from Ubuntu with user **hduser**
     ~~~
     > Running the above command should display information on formating the namenode of Hadoop with installed Java. You should observe the namenode formated and **terminated without any error**. 
 
-13. Start the Hadoop Distributed File System (DFS) services
+12. Start the Hadoop Distributed File System (DFS) services
     ~~~bash
     hduser@MyPC:~$ cd ~
     hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
@@ -457,7 +451,7 @@ Run the following commands from Ubuntu with user **hduser**
     > ~~~
     > Browse any web browser for the NameNode, by default, and it is available at URL **http://localhost:9870/**
 
-14. Start the Yet Another Resource Negotiator (YARN) service
+13. Start the Yet Another Resource Negotiator (YARN) service
     ~~~bash
     hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
     hduser@MyPC:~$ jps
@@ -469,7 +463,7 @@ Run the following commands from Ubuntu with user **hduser**
     > ~~~
     > Browse any web browser for the ResourceManager, by default, and it is available at URL **http://localhost:8088/**
 
-15. Create HDFS directories required to execute MapReduce jobs for all created users, e.g. hduser and student
+14. Create HDFS directories required to execute MapReduce jobs for all created users, e.g. hduser and student
     ~~~bash
     hduser@MyPC:~$ cd ~
     hduser@MyPC:~$ hdfs dfs -mkdir /user
