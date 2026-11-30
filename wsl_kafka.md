@@ -233,7 +233,7 @@ Read more at URL https://kafka-python.readthedocs.io/en/master/
    ...	  i += 1
    ~~~
 
-3. Use another terminal as **consumer** by login as **hduser**, activate the venv, and invoke Pyspark Shell
+3. Use another terminal as **consumer** by login as **hduser**, activate the venv, and invoke Pyspark Shell, i.e., pyspark --executor-cores 4
    ~~~python
    >>> from kafka import KafkaConsumer                                                  
    >>> from kafka import TopicPartition
