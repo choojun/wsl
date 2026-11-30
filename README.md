@@ -42,7 +42,7 @@ Assuming you have successfully set up all the required framework and software li
    tarumt@MyPC:~$ su - hduser
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ sudo service ssh start
-   hduser@MyPC:~$ sudo service ssh status
+   hduser@MyPC:~$ service ssh status
    hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
    hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
    hduser@MyPC:~$ jps
