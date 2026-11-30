@@ -164,6 +164,7 @@ Run the following commands from Ubuntu with user **hduser**
    ~~~bash
    hduser@MyPC:~$ sudo apt update && sudo apt install ufw
    hduser@MyPC:~$ sudo ufw allow ssh
+   hduser@MyPC:~$ sudo ufw allow http
    ~~~
    > Ubuntu comes with a firewall configuration tool, known as UFW. If the firewall is enabled on your system, make sure to open the targeted SSH port, i.e. port 22.
 
