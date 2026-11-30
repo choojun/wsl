@@ -50,16 +50,12 @@ HBase has many features which supports both linear and modular scaling. HBase cl
 
 1. Stop all services (if running), specifically Kafka, YARN and HDFS.
    ~~~bash
-   hduser@MyPC:~$ cd ~/kafka
-   hduser@MyPC:~/kafka$ bin/kafka-server-stop.sh
-   hduser@MyPC:~/kafka$ jps
-   hduser@MyPC:~/kafka$ cd ~/hadoop3
-   hduser@MyPC:~/hadoop3$ sbin/start-yarn.sh
-   hduser@MyPC:~/hadoop3$ jps
-   hduser@MyPC:~/hadoop3$ sbin/start-dfs.sh
-   hduser@MyPC:~/hadoop3$ jps
-   hduser@MyPC:~/hadoop3$ cd ~
-   hduser@MyPC:~$
+   hduser@MyPC:~$ cd ~
+   hduser@MyPC:~$ ~/kafka/bin/kafka-server-stop.sh
+   hduser@MyPC:~$ jps
+   hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
+   hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
+   hduser@MyPC:~$ jps
    ~~~
    > Attention! Please wait at least 30 seconds after issuing the stop command. Responses might be slow, and do use the command jps to observe the termination of service, i.e. **Kafka**.
 
