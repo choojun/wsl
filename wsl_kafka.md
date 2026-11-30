@@ -149,7 +149,9 @@
    > Note that follow the file name of the *.log file that appears in your directory
 
 
-## J5. Accessing Kafka in Python [![home](https://github.com/choojun/choojun.github.io/assets/6356054/947da4b4-f259-4b82-8961-07ca48b2811a)]()
+## J5. Accessing Kafka in Python (example with partial Coding) [![home](https://github.com/choojun/choojun.github.io/assets/6356054/947da4b4-f259-4b82-8961-07ca48b2811a)]()
+
+Read more at URL https://kafka-python.readthedocs.io/en/master/
 
 1. Login as **hduser**, activate the venv, and check the installed kafka-python package
    ~~~bash
