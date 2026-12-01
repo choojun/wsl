@@ -479,16 +479,16 @@ hduser@MyPC:~$ sudo systemctl status apache2
 
 4. Use the shell **session 1**, and run the Hive over there. Leave the session running and DO NOT CLOSE the session after the execution of following command. 
 ~~~bash
-hduser@MyPC:~$ cd ~/hive
-hduser@MyPC:~/hive$ cp ~/hbase/lib/client-facing-thirdparty/opentelemetry-semconv-1.29.0-alpha.jar  ~/hbase/lib
-hduser@MyPC:~/hive$ cd ~/hive/lib
-hduser@MyPC:~/hive/lib$ rm log4j-slf4j-impl-2.24.3.jar
+hduser@MyPC:~$ cd ~
+hduser@MyPC:~$ cp ~/hbase/lib/client-facing-thirdparty/opentelemetry-semconv-1.29.0-alpha.jar  ~/hive/lib
+hduser@MyPC:~$ cd ~/hive/lib
+hduser@MyPC:~/hive/lib$ rm ~/hive/lib/log4j-slf4j-impl-2.24.3.jar
 hduser@MyPC:~/hive/lib$ wget https://repo1.maven.org/maven2/org/apache/tez/tez-mapreduce/0.10.5/tez-mapreduce-0.10.5.jar
 hduser@MyPC:~/hive/lib$ wget https://repo1.maven.org/maven2/org/apache/tez/tez-runtime-library/0.10.5/tez-runtime-library-0.10.5.jar
 hduser@MyPC:~/hive/lib$ wget https://repo1.maven.org/maven2/org/apache/tez/tez-dag/0.10.5/tez-dag-0.10.5.jar
 hduser@MyPC:~/hive/lib$ wget https://repo1.maven.org/maven2/org/apache/tez/tez-common/0.10.5/tez-common-0.10.5.jar
-hduser@MyPC:~/hive/lib$ cd ~/hive
-hduser@MyPC:~/hive$ bin/hiveserver2
+hduser@MyPC:~/hive/lib$ cd ~
+hduser@MyPC:~$ ~/hive/bin/hiveserver2
 ~~~
 > To stop the Hive, use Ctrl-C.
 >
