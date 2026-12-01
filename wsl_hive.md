@@ -26,8 +26,9 @@ export YARN_HOME=/home/hduser/hadoop3
 export HIVE_HOME=/home/hduser/hive
 export PATH=$PATH:$HIVE_HOME/bin
 export HIVE_CONF_DIR=/home/hduser/hive/conf
-export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
-export HIVE_CLASSPATH=$HIVE_CLASSPATH:$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+export HIVE_CLASSPATH=$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+
+export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
 ~~~
 
 3. Re-load the environment.
@@ -58,8 +59,9 @@ export HADOOP_HDFS_HOME=/home/hduser/hadoop3
 export YARN_HOME=/home/hduser/hadoop3
 export HIVE_HOME=/home/hduser/hive
 export HIVE_CONF_DIR=/home/hduser/hive/conf
-export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
-export HIVE_CLASSPATH=$HIVE_CLASSPATH:$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+export HIVE_CLASSPATH=$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+
+export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
 ~~~
 
 7. Duplicate for the file ~/hive/conf/hive-env.sh 
@@ -79,8 +81,9 @@ export HADOOP_HDFS_HOME=/home/hduser/hadoop3
 export YARN_HOME=/home/hduser/hadoop3
 export HIVE_HOME=/home/hduser/hive
 export HIVE_CONF_DIR=/home/hduser/hive/conf
-export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
-export HIVE_CLASSPATH=$HIVE_CLASSPATH:$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+export HIVE_CLASSPATH=$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+
+export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
 ~~~
 
 9. Start both DFS and YARN services before create/alter those required Hive directories in the HDFS. 
@@ -119,7 +122,8 @@ hduser@MyPC:~$ jps
 
 11. Edit the ~/hadoop3/etc/hadoop/hadoop-env.sh file by including additional paths into the HADOOP_CLASSPATH as follows
 ~~~bash
-export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:$(find /home/hduser/hive/lib -type d -o -name '*.jar' | paste -sd ':' -)
+~/hadoop3/etc/hadoop/hadoop-env.sh
+export HADOOP_CLASSPATH=$(find /home/hduser/hive/lib -type d -o -name '*.jar' | paste -sd ':' -)
 xx
 xx
 xx export HADOOP_CLASSPATH=/usr/lib/jvm/java-17-openjdk-amd64/lib/tools.jar:/home/hduser/hive/lib/*:/home/hduser/hadoop3/share/hadoop/common/*:/home/hduser/hadoop3/share/hadoop/common/lib/*:/home/hduser/hadoop3/share/hadoop/client/*
@@ -155,19 +159,19 @@ hduser@MyPC:~$ sudo dpkg -i mysql-connector-j_*.deb
 hduser@MyPC:~$ sudo apt install mysql-connector-j
 ~~~
 
-3. Access the MySQL Shell, and create a dedicated username (**admin**), password (**password**) and new database metastore_db before grant permissions to the user **admin**.
+3. Access the MySQL Shell, and create a dedicated username (**APP**), password (**mine**) and new database metastore_db before grant permissions to the user **APP**.
 ~~~bash
 hduser@MyPC:~$ sudo mysql
-mysql> CREATE USER 'admin'@'localhost' IDENTIFIED BY 'password';
+mysql> CREATE USER 'APP'@'localhost' IDENTIFIED BY 'mine';
 mysql> CREATE DATABASE metastore_db;
-mysql> GRANT ALL PRIVILEGES ON metastore_db.* TO 'admin'@'localhost';
+mysql> GRANT ALL PRIVILEGES ON metastore_db.* TO 'APP'@'localhost';
 mysql> FLUSH PRIVILEGES;
 mysql> EXIT;
 ~~~
 
 4. Test the new created credentials before next step.
 ~~~bash
-hduser@MyPC:~$ mysql -u admin -p
+hduser@MyPC:~$ mysql -u APP -p
 mysql> SHOW DATABASES;
 mysql> use metastore_db;
 mysql> show tables;
@@ -188,11 +192,11 @@ mysql> EXIT;
     </property>
     <property>
       <name>javax.jdo.option.ConnectionPassword</name>
-      <value>password</value>
+      <value>mine</value>
     </property>
     <property>
       <name>javax.jdo.option.ConnectionUserName</name>
-      <value>admin</value>
+      <value>APP</value>
     </property>
     <property>
       <name>hive.exec.local.scratchdir</name>
@@ -496,13 +500,13 @@ hduser@MyPC:~$ ~/hive/bin/hiveserver2
 5. Use a new shell **session 2**. Ensure that one additional service from HiveServer2 (i.e., the RunJar process) is visible when using the jps command before launching and logging into the Beeline shell using your MySQL credentials. 
 ~~~bash
 hduser@MyPC:~$ jps
-hduser@MyPC:~$ cd ~/hive
-hduser@MyPC:~/hive$ bin/beeline
+hduser@MyPC:~$ cd ~
+hduser@MyPC:~$ ~/hive/bin/beeline
 Beeline version 4.1.0 by Apache Hive
 beeline> !connect jdbc:hive2://
 Connecting to jdbc:hive2://
-Enter username for jdbc:hive2://: admin
-Enter password for jdbc:hive2://: ********
+Enter username for jdbc:hive2://: APP
+Enter password for jdbc:hive2://: mine
 Hive Session ID = ae91436a-bdad-431b-afd7-440e9fe20cdb
 Connected to: Apache Hive (version 4.1.0)
 Driver: Hive JDBC (version 4.1.0)
@@ -542,7 +546,6 @@ Transaction isolation: TRANSACTION_REPEATABLE_READ
 0: jdbc:hive2://> DROP DATABASE choojunhive;
 0: jdbc:hive2://> show databases;
 ~~~
-> c
 > 
 > Note that we always need to terminate the running RunJar service/s (if any) BEFORE re-run the HiveServer2.
 
