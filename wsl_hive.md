@@ -261,6 +261,8 @@ export CLASSPATH=$CLASSPATH:/usr/share/java/mysql-connector-j-26.10.0.jar
 > ~~~bash
 > hduser@MyPC:~$ sudo systemctl status mysql
 > hduser@MyPC:~$ cd ~
+> hduser@MyPC:~$ sudo service ssh start
+> hduser@MyPC:~$ service ssh status
 > hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
 > hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
 > hduser@MyPC:~$ jps
