@@ -321,7 +321,7 @@ export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:$(find $TEZ_CONF_DIR -type d -o -name 
 ~~~
 
 
-4. Create file /home/hduser/tez/conf/tez-site.xml, and add the following lines.
+4. Create file ~/tez/conf/tez-site.xml, and add the following lines.
 ~~~bash
 <configuration>
     <property>
