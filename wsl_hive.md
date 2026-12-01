@@ -316,7 +316,8 @@ if [ -z "$HIVE_AUX_JARS_PATH" ]; then
 else
     export HIVE_AUX_JARS_PATH="$HIVE_AUX_JARS_PATH:$TEZ_JARS"
 fi
-export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:$TEZ_CONF_DIR:$TEZ_JARS/*:$TEZ_JARS/lib/*
+??? export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:$TEZ_CONF_DIR:$TEZ_JARS/*:$TEZ_JARS/lib/*
+export HADOOP_CLASSPATH=$HADOOP_CLASSPATH:$(find $TEZ_CONF_DIR -type d -o -name '*.jar' | paste -sd ':' -):$(find $TEZ_JARS -type d -o -name '*.jar' | paste -sd ':' -)
 ~~~
 
 
