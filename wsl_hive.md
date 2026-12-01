@@ -87,6 +87,8 @@ export HIVE_CLASSPATH=$HIVE_CLASSPATH:$(find $HIVE_HOME/lib -type d -o -name '*.
 ~~~bash
 hduser@MyPC:~$ jps
 hduser@MyPC:~$ cd ~
+hduser@MyPC:~$ sudo service ssh start
+hduser@MyPC:~$ service ssh status
 hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
 hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
 hduser@MyPC:~$ jps
