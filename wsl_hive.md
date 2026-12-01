@@ -440,16 +440,17 @@ sudo nano /var/www/html/tez-ui/config/configs.js
 11. Start Services and enable HTTPD on localhost
 ~~~bash
 hduser@MyPC:~$
-hduser@MyPC:~$ cd ~/hadoop3
-hduser@MyPC:~/hadoop3$ sbin/start-dfs.sh
-hduser@MyPC:~/hadoop3$ sbin/start-yarn.sh
-hduser@MyPC:~/hadoop3$ jps
-hduser@MyPC:~/hadoop3$ bin/yarn --daemon start timelineserver
-hduser@MyPC:~/hadoop3$ jps
-hduser@MyPC:~/hadoop3$ sudo systemctl enable --now apache2
+hduser@MyPC:~$ cd ~
+hduser@MyPC:~$ sudo service ssh start
+hduser@MyPC:~$ service ssh status
+hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
+hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
+hduser@MyPC:~$ jps
+hduser@MyPC:~$ ~/hadoop3/bin/yarn --daemon start timelineserver
+hduser@MyPC:~$ jps
+hduser@MyPC:~$ sudo systemctl enable --now apache2
 hduser@MyPC:~$ sudo systemctl start apache2
 hduser@MyPC:~$ sudo systemctl status apache2
-hduser@MyPC:~/hadoop3$ cd ~
 ~~~
 > To stop the timelineserver (also known as ApplicationHistoryServer from jps) and its related services, using the following commands
 > ~~~bash
