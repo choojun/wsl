@@ -299,7 +299,8 @@ hduser@MyPC:~$ java -cp home/hduser/hive/lib/*:/home/hduser/spark/jars/* org.apa
 hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ wget https://archive.apache.org/dist/tez/0.10.5/apache-tez-0.10.5-bin.tar.gz
 hduser@MyPC:~$ tar -xzf apache-tez-0.10.5-bin.tar.gz
-hduser@MyPC:~$ mv apache-tez-0.10.5-bin tez 
+hduser@MyPC:~$ mv apache-tez-0.10.5-bin tez
+hduser@MyPC:~$ chown hduser:hadoop -R tez
 ~~~
 
 2. Make a directory named tez, and copy the necessary files into the HDFS file system.
