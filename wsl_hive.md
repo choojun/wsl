@@ -12,9 +12,9 @@ Specifically, Hive is a distributed, fault-tolerant data warehouse system enabli
 ~~~bash
 hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ jps
-hduser@MyPC:~$ wget https://archive.apache.org/dist/hive/hive-4.1.0/apache-hive-4.1.0-bin.tar.gz
-hduser@MyPC:~$ tar -xvzf apache-hive-4.1.0-bin.tar.gz
-hduser@MyPC:~$ mv apache-hive-4.1.0-bin hive
+hduser@MyPC:~$ wget https://archive.apache.org/dist/hive/hive-4.2.1/apache-hive-4.2.1-bin.tar.gz
+hduser@MyPC:~$ tar -xvzf apache-hive-4.2.1-bin.tar.gz
+hduser@MyPC:~$ mv apache-hive-4.2.1-bin hive
 ~~~
 
 2. Edit the file ~/.bashrc with the the following lines.
@@ -286,9 +286,9 @@ export CLASSPATH=$CLASSPATH:/usr/share/java/mysql-connector-j-26.10.0.jar
 10. Use the **session 1** to run the following command to initialize MySQL as the Metastore database for Hive. It might take a few minutes. Please be patient while you wait for its completion
 ~~~bash
 hduser@MyPC:~$ cd ~
-hduser@MyPC:~$ java -cp home/hduser/hive/lib/*:/home/hduser/spark/jars/* org.apache.hive.beeline.HiveSchemaTool -initSchemaTo 4.1.0 -dbType mysql
+hduser@MyPC:~$ java -cp home/hduser/hive/lib/*:/home/hduser/spark/jars/* org.apache.hive.beeline.HiveSchemaTool -initSchemaTo 4.2.1 -dbType mysql
 ~~~
-> **Attention**: Note that in the setup of Hive 4.1.0, you may have corrupted characters in file ~/hive/conf/hive-site.xml, which is inherited from its template (duplicated in Section M1), particularlly under the description of 'hive.txn.xlock.iow'. Just delete it if there is an error, and re-run above command.
+> **Attention**: Note that in the setup of Hive 4.2.1, you may have corrupted characters in file ~/hive/conf/hive-site.xml, which is inherited from its template (duplicated in Section M1), particularlly under the description of 'hive.txn.xlock.iow'. Just delete it if there is an error, and re-run above command.
 
 
 ## M3. Install and Configure Tez with HTTPD [![home](https://github.com/choojun/choojun.github.io/assets/6356054/947da4b4-f259-4b82-8961-07ca48b2811a)]()
@@ -306,7 +306,7 @@ hduser@MyPC:~$ mv apache-tez-0.10.5-bin tez
 hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ hdfs dfs -mkdir tez
 hduser@MyPC:~$ hdfs dfs -put -f /home/hduser/tez/* /user/hduser/tez
-hduser@MyPC:~$ hdfs dfs -put /home/hduser/hive/lib/hive-exec-4.1.0.jar /user/hduser/tez
+hduser@MyPC:~$ hdfs dfs -put /home/hduser/hive/lib/hive-exec-4.2.1.jar /user/hduser/tez
 hduser@MyPC:~$ rm ~/tez/lib/slf4j-reload4j-1.7.36.jar
 ~~~
 
@@ -502,14 +502,14 @@ hduser@MyPC:~$ ~/hive/bin/hiveserver2
 hduser@MyPC:~$ jps
 hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ ~/hive/bin/beeline
-Beeline version 4.1.0 by Apache Hive
+Beeline version 4.2.1 by Apache Hive
 beeline> !connect jdbc:hive2://
 Connecting to jdbc:hive2://
 Enter username for jdbc:hive2://: APP
 Enter password for jdbc:hive2://: mine
 Hive Session ID = ae91436a-bdad-431b-afd7-440e9fe20cdb
-Connected to: Apache Hive (version 4.1.0)
-Driver: Hive JDBC (version 4.1.0)
+Connected to: Apache Hive (version 4.2.1)
+Driver: Hive JDBC (version 4.2.1)
 Transaction isolation: TRANSACTION_REPEATABLE_READ
 0: jdbc:hive2://>
 ~~~
