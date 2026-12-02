@@ -15,6 +15,7 @@ hduser@MyPC:~$ jps
 hduser@MyPC:~$ wget https://archive.apache.org/dist/hive/hive-4.2.1/apache-hive-4.2.1-bin.tar.gz
 hduser@MyPC:~$ tar -xvzf apache-hive-4.2.1-bin.tar.gz
 hduser@MyPC:~$ mv apache-hive-4.2.1-bin hive
+hduser@MyPC:~$ chown hduser:hadoop -R hive
 ~~~
 
 2. Edit the file ~/.bashrc with the the following lines.
