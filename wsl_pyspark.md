@@ -26,6 +26,7 @@
 4.	Rename the Spark folder as spark
     ~~~bash
     $ mv spark-4.0.5-bin-hadoop3-connect spark
+    $ chown hduser:hadoop -R spark
     ~~~
 
 5.	Edit the file ~/.bashrc with the the following lines
