@@ -439,6 +439,8 @@ Run the following commands from Ubuntu with user **hduser**
 12. Start the Hadoop Distributed File System (DFS) services
     ~~~bash
     hduser@MyPC:~$ cd ~
+    hduser@MyPC:~$ sudo service ssh start
+    hduser@MyPC:~$ service ssh status
     hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
     hduser@MyPC:~$ jps
     ~~~
