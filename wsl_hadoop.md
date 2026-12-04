@@ -481,7 +481,7 @@ Run the following commands from Ubuntu with user **hduser**
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ hdfs dfs -mkdir input
-   hduser@MyPC:~$ hdfs dfs -put etc/hadoop/*.xml input
+   hduser@MyPC:~$ hdfs dfs -put ~/hadoop3/etc/hadoop/*.xml input
    ~~~
 
 3. Run a MapReduce job from an example
