@@ -322,7 +322,7 @@ Run the following commands from Ubuntu with user **hduser**
 
    export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
    export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar
-   export HADOOP_LOG_DIR=${HADOOP_HOME}/logs
+   export HADOOP_LOG_DIR=/home/hduser/hadoop3/logs
    ~~~
    > Remember to save the edited file by ctrl-x.
 
