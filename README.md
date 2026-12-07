@@ -17,8 +17,8 @@ If you are using Apple machines (MacBooks and iMacs with Intel/Apple Silicon pro
 | E. [Hadoop](wsl_hadoop.md)| [Apache Hadoop](https://hadoop.apache.org/) 3.4.3| 
 | F. [HDFS File Operations and MapReduce](wsl_hdfs.md) | [Apache Hadoop](https://hadoop.apache.org/) 3.4.3 | 
 | G. [Spark, PySpark Shell, Spark SQL and JupyterLab](wsl_pyspark.md) | [Apache Spark](https://spark.apache.org/) 4.0.5 | 
-| H. [Spark and Machine Learning](wsl_pyspark_ml.md) | [Apache Spark](https://spark.apache.org/) 4.0.5 with Scala 2.13.18 --> 16 |  
-| I. [Spark and Visualisation](wsl_pyspark_viz.md) | [Apache Spark](https://spark.apache.org/) 4.0.5 with Scala 2.13.18 --> 16 | 
+| H. [Spark and Machine Learning](wsl_pyspark_ml.md) | [Apache Spark](https://spark.apache.org/) 4.0.5 with Scala 2.13.16 |  
+| I. [Spark and Visualisation](wsl_pyspark_viz.md) | [Apache Spark](https://spark.apache.org/) 4.0.5 with Scala 2.13.16 | 
 | J. [Kafka](wsl_kafka.md) | [Apache Kafka](https://kafka.apache.org/) 4.3.2 | 
 | K. [HBase](wsl_hbase.md) | [Apache HBase](https://hbase.apache.org/) 3.0.0 |
 | L. [HappyBase with HBase Thrift](wsl_happybase.md) | [HappyBase](https://happybase.readthedocs.io/) 1.2.0 | 
