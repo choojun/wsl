@@ -43,7 +43,7 @@ HBase has many features which supports both linear and modular scaling. HBase cl
    hduser@MyPC:~$ tar -xvzf hbase-byo-hadoop-3.0.0-bin.tar.gz
    hduser@MyPC:~$ mv hbase-byo-hadoop-3.0.0 hbase
    hduser@MyPC:~$ chown hduser:hadoop -R hbase
-   hduser@MyPC:~$ rm ~/hbase/lib/client-facing-thirdparty/log4j-slf4j-impl-2.25.4.jar
+   xx hduser@MyPC:~$ rm ~/hbase/lib/client-facing-thirdparty/log4j-slf4j-impl-2.25.4.jar
    ~~~
    > Find the current stable release of HBase that is compatible with your version of Hadoop at here (https://hbase.apache.org/docs/configuration/basic-prerequisites), and you may find a list of releases at Apache Hbase download page (https://hbase.apache.org/downloads.html). For example, you may adopt the tested version Hbase 3.0.0 with Hadoop 3.4.1.
 
