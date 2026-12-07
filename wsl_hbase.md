@@ -87,6 +87,7 @@ HBase has many features which supports both linear and modular scaling. HBase cl
           <name>hbase.cluster.distributed</name>
           <value>true</value>
       </property>
+   
       <property>
           <name>hbase.rootdir</name>
           <value>hdfs://localhost:9000/hbase</value>
