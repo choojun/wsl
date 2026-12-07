@@ -53,6 +53,28 @@ Assuming you have successfully set up all the required framework and software li
    > It inspects the HDFS's storage capacity, DataNode health, and block replication status, allowing administrators to browse the HDFS directory namespace and view file system logs via the HDFS NameNode Interface. <br>
    > **YARN web UI** - http://localhost:8088/ <br>
    > It  tracks cluster compute metrics like CPU and memory allocation, monitors the status of worker NodeManagers, and manages running or completed processing applications (Spark or MapReduce) through the YARN ResourceManager Interface.
+   >
+   > You may start using both **jupyter lab** and **pyspark**
+   > ~~~bash
+   > hduser@MyPC:~$ cd ~
+   > hduser@MyPC:~$ source de-test/de-test-venv/bin/activate
+   > (de-test-venv) hduser@MyPC:~$ jupyter lab
+   > (de-test-venv) hduser@MyPC:~$ pyspark
+   > Welcome to
+   >        ____              __
+   >       / __/__  ___ _____/ /__
+   >      _\ \/ _ \/ _ `/ __/  '_/
+   >     /__ / .__/\_,_/_/ /_/\_\   version 4.0.5
+   >        /_/
+   >  
+   > Using Python version 3.12.3 (main, Aug 31 2026 10:18:26)
+   > Spark context Web UI available at http://172.31.77.100:4040
+   > Spark context available as 'sc' (master = local[*], app id = local-1795359497285).
+   > SparkSession available as 'spark'.
+   > >>>
+   > >>> exit()
+   > (de-test-venv) hduser@MyPC:~$ deactivate
+   > hduser@MyPC:~$
 
 2. Start the Kafa service.
    ~~~bash
