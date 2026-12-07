@@ -59,7 +59,7 @@ Assuming you have successfully set up all the required framework and software li
    > hduser@MyPC:~$ cd ~
    > hduser@MyPC:~$ source de-test/de-test-venv/bin/activate
    > (de-test-venv) hduser@MyPC:~$ jupyter lab
-   > (de-test-venv) hduser@MyPC:~$ pyspark
+   > (de-test-venv) hduser@MyPC:~$ pyspark --executor-cores 4
    > Welcome to
    >        ____              __
    >       / __/__  ___ _____/ /__
