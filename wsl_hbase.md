@@ -34,7 +34,7 @@ HBase has many features which supports both linear and modular scaling. HBase cl
    (de-test-venv) hduser@MyPC:~$ ll ~/kafka/libs | grep kafka
    (de-test-venv) hduser@MyPC:~$ deactivate
    ~~~
-   > Reinstall the Kafka (tested Kafka 4.3.2 with Scala 2.13.18) if it is not those version of your install Scala, say 2.13.x as shown in file kafka_(Scala-version)-(Kafka-version).*. Remember to delete the existing kafka directory before begin your setup.
+   > Reinstall the Kafka (tested Kafka 4.3.2 with Scala 2.13.16) if it is not those version of your install Scala, say 2.13.x as shown in file kafka_(Scala-version)-(Kafka-version).*. Remember to delete the existing kafka directory before begin your setup.
 
 5. Download HBase.
    ~~~bash
