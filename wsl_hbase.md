@@ -12,7 +12,15 @@ HBase has many features which supports both linear and modular scaling. HBase cl
    - SSH
    - HDFS
    - YARN
-
+   ~~~bash
+   hduser@MyPC:~$ cd ~
+   hduser@MyPC:~$ sudo service ssh start
+   hduser@MyPC:~$ service ssh status
+   hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
+   hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
+   hduser@MyPC:~$ jps
+   ~~~
+   
 2. Check the installed version of Hadoop.
    ~~~bash
    hduser@MyPC:~$ cd ~
