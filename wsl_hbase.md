@@ -133,6 +133,8 @@ HBase has many features which supports both linear and modular scaling. HBase cl
 5. Start the HDFS, YARN and Kafka services.
    ~~~bash
    hduser@MyPC:~$ cd ~
+   hduser@MyPC:~$ sudo service ssh start
+   hduser@MyPC:~$ service ssh status
    hduser@MyPC:~$ ~/hadoop3/sbin/start-dfs.sh
    hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
    hduser@MyPC:~$ jps
