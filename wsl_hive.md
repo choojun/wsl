@@ -258,7 +258,8 @@ hduser@MyPC:~$ cp -f /usr/share/java/mysql-connector-j-26.10.0.jar ~/hive/lib/
 
 8. Edit the file ~/.bashrc with the the following lines
 ~~~bash
-export CLASSPATH=$CLASSPATH:/usr/share/java/mysql-connector-j-26.10.0.jar
+xx export CLASSPATH=$CLASSPATH:/usr/share/java/mysql-connector-j-26.10.0.jar
+export CLASSPATH=${JAVA_HOME}/lib/tools.jar:/usr/share/java/mysql-connector-j-26.10.0.jar
 ~~~
 > Remember to issue source ~/.bashrc after saving the file.
 
