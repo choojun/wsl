@@ -311,7 +311,7 @@ hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ hdfs dfs -mkdir tez
 hduser@MyPC:~$ hdfs dfs -put -f /home/hduser/tez/* /user/hduser/tez
 hduser@MyPC:~$ hdfs dfs -put /home/hduser/hive/lib/hive-exec-4.1.0.jar /user/hduser/tez
-hduser@MyPC:~$ rm ~/tez/lib/slf4j-reload4j-1.7.36.jar
+?? hduser@MyPC:~$ rm ~/tez/lib/slf4j-reload4j-1.7.36.jar
 ~~~
 
 3. In ~/.bashrc file, add the following lines at the end of the file.
