@@ -321,9 +321,9 @@ Run the following commands from Ubuntu with user **hduser**
    export HADOOP_OPTS="$HADOOP_OPTS --add-opens=java.base/java.util.concurrent=ALL-UNNAMED"
 
    export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
-   xx export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar
-   export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hbase/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/tez -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hive/lib -type d -o -name '*.jar' | paste -sd ':' -):/usr/share/java/mysql-connector-j-26.10.0.jar
-   export HADOOP_LOG_DIR=/home/hduser/hadoop3/logs
+   export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:/home/hduser/hive/lib/*:/home/hduser/hadoop3/share/hadoop/common/*:/home/hduser/hadoop3/share/hadoop/common/lib/*:/home/hduser/hadoop3/share/hadoop/client/*
+   export HADOOP_HOME=/home/hduser/hadoop3
+   export HADOOP_LOG_DIR=${HADOOP_HOME}/logs
    ~~~
    > Remember to save the edited file by ctrl-x.
 
