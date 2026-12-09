@@ -422,7 +422,6 @@ Run the following commands from Ubuntu with user **hduser**
 10. Edit the ~/hadoop3/etc/hadoop/yarn-env.sh file by adding the following configuration.
     ~~~bash
     # Force YARN to pass modular opens flags to its JVM instances
-    xx export YARN_OPTS="$YARN_OPTS --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED"
     export HADOOP_OPTS="$HADOOP_OPTS --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED"
     ~~~
     > Remember to save the edited file by ctrl-x.
