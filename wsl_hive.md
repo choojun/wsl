@@ -464,12 +464,11 @@ hduser@MyPC:~$ sudo systemctl status apache2
 > ~~~bash
 > hduser@MyPC:~$ sudo systemctl stop apache2
 > hduser@MyPC:~$ sudo systemctl status apache2
-> hduser@MyPC:~$ cd ~/hadoop3
-> hduser@MyPC:~/hadoop3$ bin/yarn --daemon stop timelineserver
-> hduser@MyPC:~/hadoop3$ jps
-> hduser@MyPC:~/hadoop3$ sbin/stop-yarn.sh
-> hduser@MyPC:~/hadoop3$ sbin/stop-dfs.sh
-> hduser@MyPC:~/hadoop3$ cd ~
+> hduser@MyPC:~$ ~/hadoop3bin/yarn --daemon stop timelineserver
+> hduser@MyPC:~$ jps
+> hduser@MyPC:~$ ~/hadoop3sbin/stop-yarn.sh
+> hduser@MyPC:~$ ~/hadoop3sbin/stop-dfs.sh
+> hduser@MyPC:~$ jps
 > hduser@MyPC:~$
 > ~~~
 
