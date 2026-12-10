@@ -31,7 +31,7 @@ If you are using Apple machines (MacBooks and iMacs with Intel/Apple Silicon pro
 
 
 
-## Todo 
+## Todo AFTER the Setup
 
 ### 1: To start all services ![exclamation_mark](https://github.com/choojun/choojun.github.io/assets/6356054/dd0eeedb-feac-476d-a69c-6a0aa31d4159)
 Assuming you have successfully set up all the required framework and software listed above, run the following commands on your setup or restored WSL distro, e.g. **at the beginning of every practical**.
