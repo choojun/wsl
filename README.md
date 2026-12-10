@@ -31,13 +31,14 @@ If you are using Apple machines (MacBooks and iMacs with Intel/Apple Silicon pro
 
 
 
-## Todo 1: To start all services ![exclamation_mark](https://github.com/choojun/choojun.github.io/assets/6356054/dd0eeedb-feac-476d-a69c-6a0aa31d4159)
+## Todo 
+### 1: To start all services ![exclamation_mark](https://github.com/choojun/choojun.github.io/assets/6356054/dd0eeedb-feac-476d-a69c-6a0aa31d4159)
 Assuming you have successfully set up all the required framework and software listed above, run the following commands on your setup or restored WSL distro, e.g. **at the beginning of every practical**.
 
 > [!NOTE]
 > **Session 1**
 
-1. Start the HDFS and YARN services.
+#### Step 1.1. Start the SSH, HDFS and YARN services.
    ~~~bash
    tarumt@MyPC:~$ su - hduser
    hduser@MyPC:~$ cd ~
@@ -76,7 +77,7 @@ Assuming you have successfully set up all the required framework and software li
    > (de-test-venv) hduser@MyPC:~$ deactivate
    > hduser@MyPC:~$
 
-2. Start the Kafa service.
+#### Step 1.2. Start the Kafka service.
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ KAFKA_CLUSTER_ID="$(~/kafka/bin/kafka-storage.sh random-uuid)"
@@ -89,7 +90,7 @@ Assuming you have successfully set up all the required framework and software li
 > [!NOTE]
 > **Session 2**
 
-3. Start the ZooKeeper, Hbase and Thrift services.
+#### Step 1.3. Start the ZooKeeper, Hbase and Thrift services.
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ ~/hbase/bin/hbase-daemon.sh start zookeeper
@@ -102,7 +103,7 @@ Assuming you have successfully set up all the required framework and software li
    > **HBase web UI** - http://localhost:16010 <br>
    > It monitors infrastructure health, region distribution, server loads, compaction queues, and low-latency read/write performance across Master and RegionServers.
 
-4. Start the YARN Timeline Server and HTTPD services.
+#### Step 1.4. Start the YARN Timeline Server and HTTPD services.
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ ~/hadoop3/bin/yarn --daemon start timelineserver
@@ -115,7 +116,7 @@ Assuming you have successfully set up all the required framework and software li
    > **Tez web UI** - http://localhost/tez-ui/ <br>
    > It visualises [Directed Acyclic Graphs (DAGs)](https://en.wikipedia.org/wiki/Directed_acyclic_graph), vertices, tasks, data transfer edges, and resource bottlenecks for Tez jobs.
 
-5. Start the HiveServer2
+#### Step 1.5. Start the HiveServer2
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~/hive$ ~/hive/bin/hiveserver2
@@ -129,20 +130,20 @@ Assuming you have successfully set up all the required framework and software li
 
 
 
-
-## Todo 2: To stop all services ![exclamation_mark](https://github.com/choojun/choojun.github.io/assets/6356054/dd0eeedb-feac-476d-a69c-6a0aa31d4159)
+## Todo 
+### 2: To stop all services ![exclamation_mark](https://github.com/choojun/choojun.github.io/assets/6356054/dd0eeedb-feac-476d-a69c-6a0aa31d4159)
 Assuming you have successfully set up all the required framework and software listed above, run the following commands on your setup or restored WSL distro, e.g. **at the end of every practical**.
 
 > [!NOTE]
 > **Session 2**
 
-1. Use Ctrl-c to stop HiveServer2 in Section 2.
+#### Step 2.1. Use Ctrl-c to stop HiveServer2 in Section 2 (Step 1.5).
    ~~~bash
    hduser@MyPC:~$ jps
    ~~~
    > In Section 2, you will observe that the **RunJar** service has terminated after this step. There are 12 other services running in the background, including jps.
 
-2. Stop the YARN Timeline Server and HTTPD services in Section 2.
+#### Step 2.2. Stop the YARN Timeline Server and HTTPD services in Section 2 (Step 1.4).
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ sudo systemctl stop apache2
@@ -152,7 +153,7 @@ Assuming you have successfully set up all the required framework and software li
    ~~~
    > In Section 2, you will observe that the **ApplicationHistoryServer** service has terminated after this step. There are 11 other services running in the background, including jps.
 
-3. Continue to stop the Thrift service using the identified pid in Section 2.
+#### Step 2.3. Continue to stop the Thrift service using the identified pid in Section 2 (Step 1.3).
    ~~~bash
    hduser@MyPC:~$ ps -aux | grep 9090
    hduser    9441  1.5  3.1 2928716 152960 pts/2  Sl   07:46   0:05
@@ -161,7 +162,7 @@ Assuming you have successfully set up all the required framework and software li
    ~~~
    > In Section 2, you will observe that the **ThriftServer** service has terminated after this step. There are 10 other services running in the background, including jps.
 
-4. Continue to stop the Hbase and ZooKeeper services in Section 2.
+#### Step 2.4. Continue to stop the Hbase and ZooKeeper services in Section 2 (Step 1.3).
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ ~/hbase/bin/stop-hbase.sh
@@ -173,7 +174,7 @@ Assuming you have successfully set up all the required framework and software li
 > [!NOTE]
 > **Session 1**
 
-5. Use Ctrl-c to stop Kafka in Section 1.
+#### Step 2.5. Use Ctrl-c to stop Kafka in Section 1 (Step 1.2).
    ~~~bash
    hduser@MyPC:~$ jps
    ~~~
@@ -186,12 +187,14 @@ Assuming you have successfully set up all the required framework and software li
    > In Section 1, you will observe that the **Kafka** service has terminated after this step. There are 6 other services running in the background, including jps.
 
 
-6. Continue to stop the YARN and HDFS services in Section 1.
+#### Step 2.6. Continue to stop the YARN and HDFS services in Section 1 (Step 1.1).
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ ~/hadoop3/sbin/stop-yarn.sh
    hduser@MyPC:~$ ~/hadoop3/sbin/stop-dfs.sh
    hduser@MyPC:~$ jps
+   hduser@MyPC:~$ sudo service ssh start
+   hduser@MyPC:~$ service ssh status
    ~~~
    > In Section 1, you will observe that the **NodeManager**, **ResourceManager**, **DataNode**, **NameNode**, **SecondaryNameNode** services have terminated after this step. There is 1 remaining background service running, namely jps. <br>
    > Congratulations! You have terminated all services. You may now proceed to exit all active sections.
