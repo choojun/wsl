@@ -140,7 +140,7 @@ Assuming you have successfully set up all the required framework and software li
    > **HiveServer2 web UI** - http://localhost:10002 <br>
    > It tracks client connections (JDBC/Beeline), session handles, active/completed SQL queries, and execution plans at the Hive service level.
    >
-   > You may start using both **Beeline** and **Python** (via **PyHive**) to manipulate records io Hive
+   > You may start using both **Beeline Interactive Shell** and **Python** (via **PyHive**) to manipulate records io Hive
    > ~~~bash
    > hduser@MyPC:~$ cd ~
    > hduser@MyPC:~$ ~/hive/bin/beeline
