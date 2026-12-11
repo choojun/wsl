@@ -93,7 +93,7 @@ Assuming you have successfully set up all the required framework and software li
 > [!NOTE]
 > **Session 2**
 
-#### Step 1.3. Start the ZooKeeper, Hbase and Thrift services.
+#### Step 1.3. Start the ZooKeeper, Hbase and HBase Thrift services.
    ~~~bash
    hduser@MyPC:~$ cd ~
    hduser@MyPC:~$ ~/hbase/bin/hbase-daemon.sh start zookeeper
