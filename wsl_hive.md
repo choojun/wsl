@@ -123,11 +123,15 @@ hduser@MyPC:~$ jps
 ~~~
 
 
-11. Find the targeted jar file/s. Delete the log4j-slf4j-impl-x.x.x.jar file if found multiple copies (optional)
+11. **Optional**: Find the targeted jar file/s. Delete the log4j-slf4j-impl-x.x.x.jar file if found multiple copies.
 ~~~bash
 hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ find . -name log4j-slf4j-impl-*.jar
+./hive/lib/log4j-slf4j-impl-2.24.3.jar
+./kafka/libs/log4j-slf4j-impl-2.25.5.jar
+./hbase/lib/client-facing-thirdparty/log4j-slf4j-impl-2.25.4.jar
 hduser@MyPC:~$ rm ~/hive/lib/log4j-slf4j-impl-2.24.3.jar
+hduser@MyPC:~$ rm ~/hbase/lib/client-facing-thirdparty/log4j-slf4j-impl-2.25.4.jar
 ~~~
 > We delete the file log4j-slf4j-impl-2.24.3.jar because the similar file is also presented in the Hadoop directory, and it gives error to us occasionally
 
