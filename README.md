@@ -103,6 +103,13 @@ Assuming you have successfully set up all the required framework and software li
    > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Self-check: <br>
    > **HBase web UI** - http://localhost:16010 <br>
    > It monitors infrastructure health, region distribution, server loads, compaction queues, and low-latency read/write performance across Master and RegionServers.
+   >
+   > You may start using both **HBase Shell**
+   > ~~~bash
+   > hduser@MyPC:~$ cd ~
+   > hduser@MyPC:~$ ~/hbase/bin/hbase shell
+   > ~~~
+   > To stop the HBase Shell, use either command **exit**.
 
 #### Step 1.4. Start the YARN Timeline Server and HTTPD services.
    ~~~bash
