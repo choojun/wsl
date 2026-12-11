@@ -131,7 +131,7 @@ Assuming you have successfully set up all the required framework and software li
 #### Step 1.5. Start the HiveServer2
    ~~~bash
    hduser@MyPC:~$ cd ~
-   hduser@MyPC:~/hive$ ~/hive/bin/hiveserver2
+   hduser@MyPC:~$ ~/hive/bin/hiveserver2
    hduser@MyPC:~$ jps
    ~~~
    > Start a new session, i.e. known as Session 3, to issue the command jps. You should start your practical exercises in the new Section 3. <br>
