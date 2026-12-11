@@ -476,7 +476,7 @@ hduser@MyPC:~$ sudo systemctl status apache2
 
 
 
-## M4. Running HiveServer2 and Beeline [![home](https://github.com/choojun/choojun.github.io/assets/6356054/947da4b4-f259-4b82-8961-07ca48b2811a)]()
+## M4. Running HiveServer2 and Beeline Interactive Shell [![home](https://github.com/choojun/choojun.github.io/assets/6356054/947da4b4-f259-4b82-8961-07ca48b2811a)]()
 
 1. HiveServer2 (HS2) is a service that enables clients to execute queries against Hive. HS2 supports multi-client concurrency and authentication. It is designed to provide better support for open API clients like JDBC and ODBC. Read more on HiveServer2 at URL https://cwiki.apache.org/confluence/display/Hive/HiveServer2+Overview
 
@@ -500,7 +500,7 @@ hduser@MyPC:~$ ~/hive/bin/hiveserver2
 >
 > To access the HiveServer2 web UI, visit http://localhost:10002/
 
-5. Use a new shell **session 2**. Ensure that one additional service from HiveServer2 (i.e., the RunJar process) is visible when using the jps command before launching and logging into the Beeline shell using your MySQL credentials. 
+5. Use a new shell **session 2**. Ensure that one additional service from HiveServer2 (i.e., the RunJar process) is visible when using the jps command before launching and logging into the Beeline using your MySQL credentials. 
 ~~~bash
 hduser@MyPC:~$ jps
 hduser@MyPC:~$ cd ~
