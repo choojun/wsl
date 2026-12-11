@@ -121,18 +121,8 @@ hduser@MyPC:~$ ~/hadoop3/sbin/stop-dfs.sh
 hduser@MyPC:~$ jps
 ~~~
 
-11. xx Edit the ~/hadoop3/etc/hadoop/hadoop-env.sh file by including additional paths into the HADOOP_CLASSPATH as follows
-~~~bash
-~/hadoop3/etc/hadoop/hadoop-env.sh
-xx export HADOOP_CLASSPATH=$(find /home/hduser/hive/lib -type d -o -name '*.jar' | paste -sd ':' -)
-xx
-xx
-export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hbase/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/tez -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hive/lib -type d -o -name '*.jar' | paste -sd ':' -):/usr/share/java/mysql-connector-j-26.10.0.jar
-xx
-xx export HADOOP_CLASSPATH=/usr/lib/jvm/java-17-openjdk-amd64/lib/tools.jar:/home/hduser/hive/lib/*:/home/hduser/hadoop3/share/hadoop/common/*:/home/hduser/hadoop3/share/hadoop/common/lib/*:/home/hduser/hadoop3/share/hadoop/client/*
-~~~
 
-12. Find the targeted jar file/s. Delete the log4j-slf4j-impl-x.x.x.jar file if found multiple copies (optional)
+11. Find the targeted jar file/s. Delete the log4j-slf4j-impl-x.x.x.jar file if found multiple copies (optional)
 ~~~bash
 hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ find . -name log4j-slf4j-impl-*.jar
