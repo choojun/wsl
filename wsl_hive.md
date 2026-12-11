@@ -27,9 +27,10 @@ export YARN_HOME=/home/hduser/hadoop3
 export HIVE_HOME=/home/hduser/hive
 export PATH=$PATH:$HIVE_HOME/bin
 export HIVE_CONF_DIR=/home/hduser/hive/conf
-export HIVE_CLASSPATH=$(find $HIVE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+export HIVE_CLASSPATH=/home/hduser/hive/lib/*
 
-export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:$(find /home/hduser/hadoop3/share/hadoop/common -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/client -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/hdfs -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/tools/lib -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/mapreduce -type d -o -name '*.jar' | paste -sd ':' -):$(find /home/hduser/hadoop3/share/hadoop/yarn -type d -o -name '*.jar' | paste -sd ':' -)
+export CLASSPATH=${JAVA_HOME}/lib/tools.jar:/usr/share/java/mysql-connector-j-26.10.0.jar
+export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar:/home/hduser/tez/conf/*:/home/hduser/tez/*:/home/hduser/tez/lib/*
 ~~~
 
 3. Re-load the environment.
