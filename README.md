@@ -56,7 +56,7 @@ Assuming you have successfully set up all the required framework and software li
    > **YARN web UI** - http://localhost:8088/ <br>
    > It  tracks cluster compute metrics like CPU and memory allocation, monitors the status of worker NodeManagers, and manages running or completed processing applications (Spark or MapReduce) through the YARN ResourceManager Interface.
    >
-   > You may start using both **jupyter lab** and **pyspark**
+   > You may start using the **Jupyter Lab**, **PySpark Interactive Shell** and **Python** to manipulate HDFS.
    > ~~~bash
    > hduser@MyPC:~$ cd ~
    > hduser@MyPC:~$ source de-test/de-test-venv/bin/activate
@@ -106,7 +106,7 @@ Assuming you have successfully set up all the required framework and software li
    > **HBase web UI** - http://localhost:16010 <br>
    > It monitors infrastructure health, region distribution, server loads, compaction queues, and low-latency read/write performance across Master and RegionServers.
    >
-   > You may start using both **HBase Shell**
+   > You may start using both **HBase Shell** and **Python** (via **HappyBase**) to manipulate records in HBase.
    > ~~~bash
    > hduser@MyPC:~$ cd ~
    > hduser@MyPC:~$ ~/hbase/bin/hbase shell
@@ -140,7 +140,7 @@ Assuming you have successfully set up all the required framework and software li
    > **HiveServer2 web UI** - http://localhost:10002 <br>
    > It tracks client connections (JDBC/Beeline), session handles, active/completed SQL queries, and execution plans at the Hive service level.
    >
-   > You may start using both **Beeline**
+   > You may start using both **Beeline** and **Python** (via **PyHive**) to manipulate records io Hive
    > ~~~bash
    > hduser@MyPC:~$ cd ~
    > hduser@MyPC:~$ ~/hive/bin/beeline
