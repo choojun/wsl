@@ -108,6 +108,8 @@ Assuming you have successfully set up all the required framework and software li
    > ~~~bash
    > hduser@MyPC:~$ cd ~
    > hduser@MyPC:~$ ~/hbase/bin/hbase shell
+   > hbase(main):001:0>
+   > hbase(main):002:0>
    > ~~~
    > To stop the HBase Shell, use either command **exit**.
 
