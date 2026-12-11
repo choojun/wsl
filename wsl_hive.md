@@ -133,7 +133,7 @@ hduser@MyPC:~$ find . -name log4j-slf4j-impl-*.jar
 hduser@MyPC:~$ rm ~/hive/lib/log4j-slf4j-impl-2.24.3.jar
 hduser@MyPC:~$ rm ~/hbase/lib/client-facing-thirdparty/log4j-slf4j-impl-2.25.4.jar
 ~~~
-> We delete the file log4j-slf4j-impl-2.24.3.jar because the similar file is also presented in the Hadoop directory, and it gives error to us occasionally
+> We delete the jar files because the similar file is also presented in the Hadoop directory, and it gives error to us occasionally
 
 ## M2. Install and Configure MySQL with JDBC Driver [![home](https://github.com/choojun/choojun.github.io/assets/6356054/947da4b4-f259-4b82-8961-07ca48b2811a)]()
 
