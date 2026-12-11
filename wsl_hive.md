@@ -251,9 +251,8 @@ hduser@MyPC:~$ cp -f /usr/share/java/mysql-connector-j-26.10.0.jar ~/hive/lib/
 ~~~
 > **Attention**: ensure Hadoop, Spark, HBase and Hive are successfully installed **BEFORE** proceeding with this step. **You need to redo this step if ANY CHANGES on the involved their files in nearly future.**
 
-8. Edit the file ~/.bashrc with the the following lines
+8. Edit the file ~/.bashrc, and ensure that it is with the the following line.
 ~~~bash
-xx export CLASSPATH=$CLASSPATH:/usr/share/java/mysql-connector-j-26.10.0.jar
 export CLASSPATH=${JAVA_HOME}/lib/tools.jar:/usr/share/java/mysql-connector-j-26.10.0.jar
 ~~~
 > Remember to issue source ~/.bashrc after saving the file.
