@@ -49,7 +49,7 @@ Assuming you have successfully set up all the required framework and software li
    hduser@MyPC:~$ ~/hadoop3/sbin/start-yarn.sh
    hduser@MyPC:~$ jps
    ~~~
-   > Six (6) active services can be observed, including jps, **DataNode**, **NameNode**, **SecondaryNameNode**, **NodeManager**, **ResourceManager**. <br>
+   > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Six (6) active services can be observed, including jps, **DataNode**, **NameNode**, **SecondaryNameNode**, **NodeManager**, **ResourceManager**. <br>
    > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Self-check: <br>
    > **HDFS web UI** - http://localhost:9870 <br>
    > It inspects the HDFS's storage capacity, DataNode health, and block replication status, allowing administrators to browse the HDFS directory namespace and view file system logs via the HDFS NameNode Interface. <br>
@@ -87,8 +87,8 @@ Assuming you have successfully set up all the required framework and software li
    ~~~
    > You may start using the Kafka service in the **Linux shell (e.g. Bash)**, the **PySpark interactive shell**, and **Python**.
    > 
-   > Start a new session, i.e. known as Session 2, to issue the command jps.
-   > Seven (7) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, **kafka**. <br>
+   > Start a new session, i.e. known as Session 2, to issue the command jps. <br>
+   > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Seven (7) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, **kafka**. <br>
 
 > [!NOTE]
 > **Session 2**
@@ -101,7 +101,7 @@ Assuming you have successfully set up all the required framework and software li
    hduser@MyPC:~$ ~/hbase/bin/hbase thrift start -p 9090 &
    hduser@MyPC:~$ jps
    ~~~
-   > Eleven (11) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, kafka, **HQuorumPeer**, **HMaster**, **HRegionServer**, **ThriftServer**. <br>
+   > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Eleven (11) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, kafka, **HQuorumPeer**, **HMaster**, **HRegionServer**, **ThriftServer**. <br>
    > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Self-check: <br>
    > **HBase web UI** - http://localhost:16010 <br>
    > It monitors infrastructure health, region distribution, server loads, compaction queues, and low-latency read/write performance across Master and RegionServers.
@@ -123,7 +123,7 @@ Assuming you have successfully set up all the required framework and software li
    hduser@MyPC:~$ sudo systemctl start apache2
    hduser@MyPC:~$ sudo systemctl status apache2
    ~~~
-   > Twelve (12) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, kafka, HQuorumPeer, HMaster, HRegionServer, ThriftServer, **ApplicationHistoryServer**. <br>
+   > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Twelve (12) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, kafka, HQuorumPeer, HMaster, HRegionServer, ThriftServer, **ApplicationHistoryServer**. <br>
    > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Self-check: <br>
    > **Tez web UI** - http://localhost/tez-ui/ <br>
    > It visualises [Directed Acyclic Graphs (DAGs)](https://en.wikipedia.org/wiki/Directed_acyclic_graph), vertices, tasks, data transfer edges, and resource bottlenecks for Tez jobs.
@@ -135,7 +135,7 @@ Assuming you have successfully set up all the required framework and software li
    hduser@MyPC:~$ jps
    ~~~
    > Start a new session, i.e. known as Session 3, to issue the command jps. You should start your practical exercises in the new Section 3. <br>
-   > Thirteen (13) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, kafka, HQuorumPeer, HMaster, HRegionServer, ThriftServer, ApplicationHistoryServer, **RunJar**. <br>
+   > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Thirteen (13) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, kafka, HQuorumPeer, HMaster, HRegionServer, ThriftServer, ApplicationHistoryServer, **RunJar**. <br>
    > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Self-check: <br>
    > **HiveServer2 web UI** - http://localhost:10002 <br>
    > It tracks client connections (JDBC/Beeline), session handles, active/completed SQL queries, and execution plans at the Hive service level.
