@@ -73,7 +73,7 @@ HBase has many features which supports both linear and modular scaling. HBase cl
    ~~~bash
    export HBASE_HOME=/home/hduser/hbase
    export PATH=$PATH:$HBASE_HOME/bin
-   export HBASE_CLASSPATH=$(find $HBASE_HOME/lib -type d -o -name '*.jar' | paste -sd ':' -)
+   export HBASE_CLASSPATH=$HBASE_HOME/lib/*
    ~~~
    > Remember to issue source ~/.bashrc after saving the file.
 
