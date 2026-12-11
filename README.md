@@ -128,6 +128,23 @@ Assuming you have successfully set up all the required framework and software li
    > <img width="28" height="25" alt="o5" src="https://github.com/user-attachments/assets/0ef39d71-d3a0-4088-99d1-0d2861a016df" /> Self-check: <br>
    > **HiveServer2 web UI** - http://localhost:10002 <br>
    > It tracks client connections (JDBC/Beeline), session handles, active/completed SQL queries, and execution plans at the Hive service level.
+   >
+   > You may start using both **Beeline**
+   > ~~~bash
+   > hduser@MyPC:~$ cd ~
+   > hduser@MyPC:~$ ~/hive/bin/beeline
+   > Beeline version 4.1.0 by Apache Hive
+   > beeline> !connect jdbc:hive2://
+   > Connecting to jdbc:hive2://
+   > Enter username for jdbc:hive2://: APP
+   > Enter password for jdbc:hive2://: mine
+   > Hive Session ID = ae91436a-bdad-431b-afd7-440e9fe20cdb
+   > Connected to: Apache Hive (version 4.1.0)
+   > Driver: Hive JDBC (version 4.1.0)
+   > Transaction isolation: TRANSACTION_REPEATABLE_READ
+   > 0: jdbc:hive2://>
+   > ~~~
+   > To stop the Beeline, use either command **!q** (after login Beeline) or **Ctrl-c** (before login Beeline).
 
 
 
