@@ -85,6 +85,8 @@ Assuming you have successfully set up all the required framework and software li
    hduser@MyPC:~$ ~/kafka/bin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c ~/kafka/config/server.properties
    hduser@MyPC:~$ ~/kafka/bin/kafka-server-start.sh ~/kafka/config/server.properties
    ~~~
+   > You may start using the Kafka service in the **Linux shell (e.g. Bash)**, the **PySpark interactive shell**, and **Python**.
+   > 
    > Start a new session, i.e. known as Session 2, to issue the command jps.
    > Seven (7) active services can be observed, including jps, DataNode, NameNode, SecondaryNameNode, NodeManager, ResourceManager, **kafka**. <br>
 
