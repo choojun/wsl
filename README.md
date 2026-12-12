@@ -131,6 +131,8 @@ Assuming you have successfully set up all the required framework and software li
 #### Step 1.5. Start the HiveServer2
    ~~~bash
    hduser@MyPC:~$ cd ~
+   hduser@MyPC:~$ sudo systemctl start mysql
+   hduser@MyPC:~$ sudo systemctl status mysql
    hduser@MyPC:~$ ~/hive/bin/hiveserver2
    hduser@MyPC:~$ jps
    ~~~
