@@ -308,7 +308,7 @@ hduser@MyPC:~$ hdfs dfs -put /home/hduser/hive/lib/hive-exec-4.1.0.jar /user/hdu
 ?? hduser@MyPC:~$ rm ~/tez/lib/slf4j-reload4j-1.7.36.jar
 ~~~
 
-3. In ~/.bashrc file, add the following lines at the end of the file.
+3. In ~/.bashrc file, add/edit the following lines at the end of the file.
 ~~~bash
 export TEZ_HOME=/home/hduser/tez
 export TEZ_CONF_DIR=/home/hduser/tez/conf
