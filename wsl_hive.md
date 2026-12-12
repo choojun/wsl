@@ -305,8 +305,17 @@ hduser@MyPC:~$ cd ~
 hduser@MyPC:~$ hdfs dfs -mkdir tez
 hduser@MyPC:~$ hdfs dfs -put -f /home/hduser/tez/* /user/hduser/tez
 hduser@MyPC:~$ hdfs dfs -put /home/hduser/hive/lib/hive-exec-4.1.0.jar /user/hduser/tez
-?? hduser@MyPC:~$ rm ~/tez/lib/slf4j-reload4j-1.7.36.jar
 ~~~
+> **Optional**: Find the targeted jar file/s. Delete the slf4j-reload4j-x.x.x.jar file if found multiple copies.
+> ~~~bash
+> hduser@MyPC:~$ cd ~
+> hduser@MyPC:~$ find . -name find . -name slf4j-reload4j-*
+> ./hadoop3/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar
+> ./tez/lib/slf4j-reload4j-1.7.36.jar
+> hduser@MyPC:~$ rm ~/tez/lib/slf4j-reload4j-1.7.36.jar
+> ~~~
+> We delete the jar files because the similar file is also presented in the Hadoop directory, and it gives error to us occasionally.
+
 
 3. In ~/.bashrc file, add/edit the following lines at the end of the file.
 ~~~bash
